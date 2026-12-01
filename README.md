@@ -13,7 +13,7 @@
 6. Вывести название типа и результат.
 7. Конец
 ## 3. Блок-схема и код
-![Блок-схема работы 12]()
+![Блок-схема работы 12](https://raw.githubusercontent.com/Lerik612/domashka12/795c90e3566e2b40ce2a9adff9f1bbe92a7e8c93/blok-shema12.svg)
 
 ```c
 #define _CRT_SECURE_NO_WARNINGS
